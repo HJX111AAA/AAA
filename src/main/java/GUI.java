@@ -65,8 +65,16 @@ public class GUI extends JFrame {
         JTextField start = new JTextField();
         JTextField end = new JTextField();
 
-        startbt.addActionListener(e -> uploadImage());
-        endbt.addActionListener(e -> uploadImage());
+        startbt.addActionListener(new ActionListener() {
+            @Override
+            public void actionPerformed(ActionEvent e) {}
+        });
+        endbt.addActionListener(new MyAction(){
+            @Override
+            public void actionPerformed(ActionEvent e) {
+
+            }
+        });
 
 
          start.addActionListener(e -> {
